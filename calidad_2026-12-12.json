@@ -1,17 +1,17 @@
 {
-  "cne_total": 15048,
+  "cne_total": 15050,
   "coordenadas_invalidas": 85,
-  "sin_precio": 1129,
-  "precio_dudoso": 10,
-  "match_osm": 8260,
+  "sin_precio": 1128,
+  "precio_dudoso": 11,
+  "match_osm": 8261,
   "match_denue": 0,
   "permiso_duplicado": 0,
   "municipio_por_denue": 0,
   "municipio_por_poligono": 0,
-  "sin_municipio": 14963,
+  "sin_municipio": 14965,
   "profeco_filas": 0,
   "profeco_sin_estacion": 0,
   "profeco_estaciones": 0,
   "profeco_evitar": 0,
-  "estaciones_publicadas": 14963
+  "estaciones_publicadas": 14965
 }
