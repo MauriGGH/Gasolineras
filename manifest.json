@@ -1,7 +1,7 @@
 {
   "version_contrato": "1",
-  "fecha_datos": "2026-12-25",
-  "generado": "2026-12-25T07:23:48+00:00",
+  "fecha_datos": "2026-12-26",
+  "generado": "2026-12-26T06:58:16+00:00",
   "pasos_omitidos": [
     "denue (sin denue.csv)",
     "municipios por polígono (sin data/geo/municipios.geojson)",
@@ -14,14 +14,14 @@
     "precios_agregados.json",
     "evitar_permisos.json",
     "huachicol_estados.json",
-    "calidad_2026-12-25.json"
+    "calidad_2026-12-26.json"
   ],
   "calidad": {
     "cne_total": 15052,
     "coordenadas_invalidas": 85,
-    "sin_precio": 1118,
+    "sin_precio": 1119,
     "precio_dudoso": 13,
-    "match_osm": 8271,
+    "match_osm": 8272,
     "match_denue": 0,
     "permiso_duplicado": 0,
     "municipio_por_denue": 0,
